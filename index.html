@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0a191a">
+<title>您的生意，哪一步用得上 AI？｜商会课前调研</title>
+<meta name="description" content="从找客户、谈订单，到管库存、对账。用 3 分钟选出您希望商会现场演示的经营难题。">
+<meta property="og:title" content="您的生意，哪一步用得上 AI？｜商会课前调研"><meta property="og:image" content="https://bihu1218.github.io/ai-creator-check/cover.jpg">
+<style>
+:root{--ink:#091919;--snow:#faf6ea;--copper:#ffbe86;--soft:#b9c5bf;--line:#dae6da30;--song:'Noto Serif SC','Songti SC','STSong','SimSun',serif;--simple:'PingFang SC','Microsoft YaHei',sans-serif;--num:Georgia,serif;color-scheme:dark}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}body{margin:0;color:var(--snow);background:var(--ink);font:16px/1.75 var(--simple);letter-spacing:.027em}button,input,a,textarea{color:inherit;font:inherit;letter-spacing:inherit}button,a{cursor:pointer;border:0;background:none;display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:0;transition:.23s;touch-action:manipulation;text-decoration:none}button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--copper);outline-offset:4px}
+h1,h2,h3,p,figure{margin:0}h1,h2,h3,.serif{font-family:var(--song);font-weight:560;line-height:1.5;text-wrap:pretty}h2{font-size:clamp(25px,3.1vw,40px);margin:11px 0 15px}h3{font-size:23px;margin:12px 0}
+main:focus{outline:0}main{min-height:100svh;position:relative;isolation:isolate}header,.row,.rail,footer{display:flex;justify-content:space-between;align-items:center;gap:12px}
+header{height:90px;padding:0 5.3%;position:relative;z-index:3}header button{font-size:14px}.brand{font:600 21px var(--song);letter-spacing:.16em}.mark{display:inline-flex;gap:3px;transform:skew(-20deg);margin:0 5px}.mark i{display:block;width:5px;height:23px;background:currentColor}.mark i:nth-child(2){opacity:.7}.mark i:last-child{opacity:.4}
+.ghost,.go,.chip{border:1px solid #f0f8ec55;border-radius:99px;padding:9px 18px;line-height:1.5;font-size:15px}.go{color:#11201c;background:var(--snow);font-weight:600;min-height:56px;padding:14px 28px;font-size:17px;border-color:transparent;gap:18px}.muted,small{font-size:14px;color:var(--soft)}.warm{color:var(--copper)}.eyebrow{font-size:13px;letter-spacing:.22em;color:var(--copper);display:flex;align-items:center;gap:14px}.eyebrow:before{content:"";height:1px;width:30px;background:currentColor}.mono{font:italic 20px var(--num)}
+@keyframes emerge{from{transform:translateY(10px);opacity:0}}@keyframes light{0%,100%{opacity:.15}52%{opacity:.32}}@keyframes fall{to{transform:translate(30px,-97px);opacity:0}}
+.enter{animation:emerge .54s both}.cover{overflow:hidden;position:relative;display:flex;flex-direction:column;min-height:100svh;background:#081817;isolation:isolate}.picture{display:block;background-size:200% 200%;background-image:url("enterprise.webp");position:relative;background-position:var(--pos);overflow:hidden}.cover .hero{position:absolute;right:0;top:0;bottom:0;width:min(66%,95svh);z-index:-3;overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 34%)}
+.tile{position:absolute;inset:0;margin:auto;aspect-ratio:2/3;width:100%;height:auto;max-width:none}.hero .tile{width:max(100%,66.8svh);left:50%;transform:translateX(-50%);margin-left:0;right:auto;top:50%;bottom:auto;translate:0 -50%}
+.cover:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#04141772,transparent 19%,transparent 70%,#08121188);z-index:-1;pointer-events:none}
+.cover .copy{margin:auto 0 auto 8%;padding:45px 0 66px;width:45%;text-shadow:0 2px 20px #06212366}.copy h1{font-size:clamp(42px,4.85vw,87px);letter-spacing:.045em;line-height:1.34;margin:25px 0}.copy p{color:#e4e7dc;font-size:clamp(16px,1.28vw,21px);line-height:1.95}.cover .go{min-width:234px}.begin{margin-top:38px;display:flex;align-items:center;gap:26px}.begin .muted{color:#dddcd0}.cover footer{margin:0 5.3%;padding:19px 0 30px;font-size:14px;color:#e0e1d8}.cover footer button{font-size:15px}.glow{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 18% 29%,#ffe295c9,transparent 21%);animation:light 6s ease-in-out infinite;mix-blend-mode:screen}.dust{position:absolute;inset:0;overflow:hidden;pointer-events:none}.dust i{position:absolute;background:#ffebc5;border-radius:100%;width:2px;height:2px;animation:fall 6s infinite both;box-shadow:0 0 4px #ffd2a294}
+.page{width:min(750px,88%);margin:clamp(12px,4vh,55px) auto 80px}.progress{display:flex;gap:6px;margin:14px 0 32px}.progress i{background:var(--line);height:3px;flex:1}.progress i.on{background:var(--copper)}.step{color:var(--copper);font:italic 25px var(--num)}.doc{border-left:2px solid var(--copper);margin:24px 0;padding:3px 18px;font:500 21px/1.85 var(--song);color:#fbebd3;white-space:pre-line}
+.choices{display:grid;gap:12px;margin:24px 0 16px}.option{width:100%;display:flex;text-align:left;justify-content:start;padding:17px 21px;gap:18px;border:1px solid var(--line);background:#ffffff04;border-radius:14px;line-height:1.68}.option em{font:italic 23px var(--num);color:var(--copper)}.option.chosen,.chip.chosen{background:#f7d6a615;border-color:var(--copper)}
+.chips{display:flex;gap:9px;flex-wrap:wrap;margin:14px 0 19px}.chip{padding:8px 16px}.control{margin-top:25px}.go:disabled{opacity:.38;cursor:default}.hint{font-size:14px;color:var(--soft)}.stack{display:grid;gap:16px}.split{display:grid;grid-template-columns:1fr 1fr;gap:18px}.scene{position:relative;overflow:hidden;aspect-ratio:1.52;background:#000;border-radius:12px}.scene .tile{top:50%;bottom:auto;transform:translateY(-50%)}.scene:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 60%,#000b);pointer-events:none}.scene .capt{position:absolute;bottom:8%;z-index:1;left:0;right:0;text-align:center;font:600 21px var(--song);text-shadow:0 1px 12px black}.mini{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.mini button{display:block;position:relative;text-align:center;color:var(--soft);font-size:15px}.mini .picture{aspect-ratio:2/3;border-radius:6px;margin-bottom:9px;opacity:.72}.mini .chosen .picture{opacity:1;outline:2px solid var(--copper);outline-offset:3px}.mini .chosen{color:var(--copper)}
+.report{width:min(1140px,90%);display:grid;grid-template-columns:.88fr 1.12fr;align-items:start;gap:6%;margin:26px auto 90px}.left{position:sticky;top:20px}.piece{aspect-ratio:2/3;position:relative;isolation:isolate;overflow:hidden;border-radius:8px;padding:7%;display:flex;flex-direction:column;justify-content:space-between}.piece .tile{z-index:-3}.piece:before{content:"";position:absolute;inset:0;background:linear-gradient(#06151488,transparent 30%,transparent 42%,#021012e6);z-index:-1}.piece h2{font-size:clamp(29px,3.1vw,49px);line-height:1.32;white-space:pre-line;letter-spacing:.04em}.piece .row{font-size:14px}.piece p{color:#ffedda}.duo{display:flex;gap:12px;margin-top:16px}.duo>*{flex:1;padding:12px 7px;font-size:15px;min-height:49px}.section{border-bottom:1px solid var(--line);padding:28px 0}.section:first-child{padding-top:0}.section p{color:#d7ded9;line-height:1.94;margin-bottom:10px}.section p.warm{color:var(--copper)}.section .doc{font:16px/1.85 var(--simple)}.day{display:flex;align-items:baseline;gap:15px;width:100%;text-align:left;justify-content:start;padding:13px 0;border-bottom:1px solid var(--line)}.day em{font:italic 20px var(--num);color:var(--copper)}.day.active{color:#97ada4;text-decoration:line-through}.day span{margin-left:auto;flex:none}.log{display:flex;border-bottom:1px solid var(--line);padding:15px 0;justify-content:start;gap:19px;width:100%;text-align:left}.log .picture{width:78px;aspect-ratio:2/3;border-radius:4px}.log b{font:600 21px var(--song)}
+dialog{width:min(425px,94vw);padding:20px;border:1px solid var(--line);background:#102526;color:var(--snow);border-radius:16px;max-height:92svh}dialog::backdrop{background:#000c}dialog img{display:block;margin:15px auto;max-width:100%;max-height:56svh}dialog .row{margin-bottom:12px}dialog .close{width:34px;height:34px;font-size:25px}dialog a,dialog button.go{width:100%}dialog textarea{width:100%;background:#061413;border:1px solid var(--line);padding:12px;min-height:120px}.center{text-align:center}.wide{width:100%;margin-top:16px}.qr{background:white;width:145px;border:7px solid white}#toast{position:fixed;bottom:6%;left:50%;transform:translateX(-50%);background:var(--snow);color:var(--ink);padding:11px 22px;z-index:8;border-radius:40px;width:max-content;max-width:90%}
+@media(hover:hover){.go:not(:disabled):hover{transform:translateY(-2px);background:#ffdfb4}.option:hover,.chip:hover,.ghost:hover{border-color:var(--copper);background:#ffeed408}.mini button:hover .picture{opacity:1}}
+@media(max-width:860px){header{height:74px;padding:0 6%}.brand{font-size:18px}.mark i{height:19px;width:4px}.cover .hero{width:100%;mask-image:none}.hero .tile{width:max(100%,66.8svh);left:50%;top:40%}.cover:after{background:linear-gradient(180deg,#0714179c 0%,transparent 20%,transparent 36%,#04141669 51%,#061516f9 79%,#071817 94%)}.cover .copy{margin:auto 0 0;width:100%;padding:25vh 7% 0;text-shadow:0 2px 15px #0009}.copy h1{font-size:clamp(34px,9.5vw,53px);line-height:1.33;margin:11px 0 13px}.copy p{font-size:15px;line-height:1.85}.begin{margin-top:24px;gap:14px}.cover .go{min-width:0;width:100%;min-height:54px}.cover footer{margin:0 7%;padding:18px 0 max(21px,env(safe-area-inset-bottom));font-size:13px}.cover footer button{font-size:14px}.eyebrow{font-size:12px}.report{display:block;max-width:560px}.left{position:static;margin-bottom:32px}.piece{max-width:450px;margin:auto}.piece h2{font-size:clamp(27px,8.8vw,45px)}.mini{gap:9px}.mini button{font-size:13px}.option{padding:15px;gap:14px;font-size:16px}.page{margin-top:14px}.doc{font-size:19px}.scene{aspect-ratio:1.2}.scene .capt{font-size:17px}.progress{margin:10px 0 23px}.section{padding:22px 0}.section p{line-height:1.85}.chip{font-size:14px}.stack{gap:11px}.duo{gap:8px}.go{min-height:51px}.duo>*{min-height:48px}.split{gap:12px}}
+@media(max-width:860px) and (max-height:740px){.copy h1{font-size:33px}.copy p{font-size:14px}.cover .copy{padding-top:19vh}.cover footer{padding:14px 0}.begin{margin-top:16px}header{height:64px}.hero .tile{top:36%}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.duration{font-size:14px;font-weight:400;padding-left:18px;border-left:1px solid #1b312947}
+.exam{width:min(1190px,89%);margin:3vh auto 80px;display:grid;grid-template-columns:34% 1fr;gap:8%}.exam aside{position:sticky;align-self:start;top:30px;aspect-ratio:2/3;border-radius:6px;overflow:hidden}.shade{position:absolute;inset:0;background:linear-gradient(transparent 50%,#031512ed)}.plate{position:absolute;bottom:7%;left:8%;right:6%;font-size:13px;color:#f2eee0}.plate b{font:600 27px/1.65 var(--song);display:block;margin-top:8px}
+article{min-width:0}.exam h2{font-size:clamp(25px,2.42vw,34px)}.columns{grid-template-columns:1fr 1fr;gap:10px}.columns .option{padding:14px;font-size:15px;gap:10px}.option em{flex:none;min-width:18px}.square{display:block;width:18px;height:18px;border:1px solid #d7ded694;border-radius:5px}.chosen .square{background:var(--copper);border-color:var(--copper)}.chosen .square:after{content:"";width:5px;height:9px;border:solid var(--ink);border-width:0 2px 2px 0;display:block;margin:1px 0 0 5px;transform:rotate(45deg)}
+.control{padding:12px 0;background:linear-gradient(#091919f2,#091919);position:sticky;bottom:0;z-index:2}.control .go{min-width:132px}.fields label{display:block;margin:24px 0 9px}.fields input,.fields textarea{display:block;width:100%;padding:14px;background:#ffffff06;border-radius:12px;border:1px solid var(--line);font-size:16px;color:var(--snow);resize:vertical}.fields .hint{margin-top:16px}.piece .name{overflow-wrap:anywhere;font-size:18px}.meter{height:3px;background:#ffffff45;margin:18px 0 12px}.meter i{display:block;height:100%;background:var(--copper);transform-origin:left;animation:grow 1s both}@keyframes grow{from{transform:scaleX(0)}}.spaced{margin-top:14px}.brief{background:#f3da9610;color:#ffe4c9;padding:18px;margin-top:20px;border-radius:9px}
+.item{margin-top:16px}.item b{color:var(--copper);font-weight:500}.facts{display:grid;grid-template-columns:105px 1fr;gap:12px;padding:10px 0;border-top:1px solid var(--line);margin:0}.facts b{color:var(--soft)}.facts p{margin:0}.pick{padding:17px;border:1px solid #ffc57d8f;border-radius:12px}.section,.log{overflow-wrap:anywhere}.qr{display:block;margin:20px auto}.report .content{min-width:0}.intro{font-size:17px}.go{font-family:var(--simple)}
+@media(max-width:860px){.exam{display:block;width:min(89%,620px);margin:15px auto 38px}.exam aside{display:none}.control{padding:14px 0 max(14px,env(safe-area-inset-bottom));margin-top:16px}.columns .option{font-size:14px;padding:12px 9px;line-height:1.55;gap:8px}.columns{gap:9px}.exam h2{font-size:26px}.control small{font-size:13px}.control .go{padding:12px 18px;min-width:112px;font-size:16px}.cover .copy p{font-size:clamp(13px,3.6vw,16px)}.exam .eyebrow{font-size:13px}.facts{grid-template-columns:100px 1fr}.cover .copy{padding-top:23vh}.cover footer{font-size:12px}.piece .row{font-size:13px}}
+@media(max-width:355px){.columns .option{font-size:13px}.cover .copy p{font-size:13px}.cover footer{font-size:11px}.cover footer button{font-size:12px}.control .go{font-size:14px}.exam h2{font-size:23px}}.picture{background-size:100% 100%}.copy h1 i{font:italic 1.12em/1 Georgia;color:var(--copper)}.cover .hero{width:min(60%,85svh);mask-image:linear-gradient(90deg,transparent,black 18%)}.hero .tile{width:100%;top:50%}.cover{background:linear-gradient(105deg,#061818,#031c1b)}.hero{mask-image:linear-gradient(90deg,transparent,black 18%)}.glow{background:radial-gradient(ellipse at 45% 56%,#ffa9368a,transparent 42%)}.hero .dust{opacity:.4}.copy h1{font-size:clamp(40px,4.55vw,78px)}.cover .copy{width:50%;padding-left:0;margin-left:7%}.brand{font-family:var(--simple);font-weight:500}.duration{font-size:14px}.go{background:#ffdaa4}.exam .plate{line-height:1.4}.fields select{display:block;width:100%;padding:11px 14px;border:1px solid var(--line);border-radius:10px;font:inherit;color:inherit;background:#152625}.item b{font-weight:600}.piece:before{background:linear-gradient(#04171860,transparent 35%,#08121255 52%,#021112f5)}.content>h2{font-size:clamp(24px,2.45vw,34px)}.piece h2{font-size:clamp(30px,3.2vw,42px)}dialog details p{margin:12px 0}summary{cursor:pointer;color:var(--copper)}.exam h2{font-family:var(--simple);font-weight:600}
+@media(max-width:860px){.cover .hero{width:100%;mask-image:none}.hero .tile{width:min(107%,73svh);top:31%}.cover .copy{width:100%;padding:28vh 6.5% 0;margin:auto 0 0}.copy h1{font-size:clamp(32px,8.8vw,52px);line-height:1.34;letter-spacing:.01em}.cover .copy p{font-size:clamp(13px,3.7vw,17px)}.cover:after{background:linear-gradient(#0319165c,transparent 15%,transparent 36%,#051715ab 54%,#071817 69%)}.hero .glow{display:none}.cover .eyebrow{font-size:13px;letter-spacing:.11em}.cover .brand{font-size:16px}.cover footer{font-size:12px}.cover .begin{margin-top:22px}.exam .columns .option{font-size:15px}.cover .hero{background:#021b19}.cover .hero .tile{mask-image:linear-gradient(transparent,black 17%,black 79%,transparent)}}
+@media(max-width:860px) and (max-height:740px){.cover .copy{padding-top:18vh}.hero .tile{top:28.5%;width:min(103%,67svh)}.cover:after{background:linear-gradient(#0319165c,transparent 17%,transparent 31%,#051715cd 49%,#071817 65%)}.copy h1{font-size:clamp(27px,8vw,34px)}.cover .begin{margin-top:13px}.cover footer{padding:15px 0}.copy p{font-size:13px!important}.cover .go{min-height:50px}}.focusline{font-size:15px;line-height:1.5;margin-top:6px}.plate{overflow-wrap:anywhere}#toast{bottom:auto;top:13%;font-size:14px;pointer-events:none}.exam aside .tile{background-size:100% 100%}.piece .row{line-height:1.5}.piece h2{margin:6px 0}.cover .eyebrow{color:#ffc885}.exam .columns .option{padding:14px 10px}.content .brief{font-size:17px}@media(max-width:370px){.exam .columns .option{font-size:14px;padding:12px 7px}.focusline{font-size:13px}.piece .name{font-size:16px}}</style></head><body><main tabindex="-1"></main><dialog></dialog><div role="status" id="toast" hidden></div><script>
+const testUrl="https://bihu1218.github.io/ai-creator-check/",qrData=[37, "AAAAAAAAAAAAAAAAAAAAAAAAAP4qu/gEFS9QQC6CKroBddjV0AukT66AQW2hBAP6qq/gAA50AAD719VQAsVH1EASiWlgARoWE6AM/vTWAHyCfcQDmGczgBIWMMIAt3d0YAdKR91AJrjTaAEi1DAgD/L8+4AAcFR8A/t264AQTkMSALr/T6gF1WdjwC6hbvwBBeccoA/vxkoAAAAAAAAAAAAAAAAAAAAAAAAAAA=="];
+const values=[[],
+['只听过，还没亲手用','偶尔问几个问题','每周用几次，处理具体工作','几乎每天都用','每天多次，已是工作习惯'],
+['豆包','DeepSeek','腾讯元宝','Kimi','千问','百度文心','WorkBuddy 等办公助手','ChatGPT 等其他工具','还没有用过'],
+['查资料、问问题','写宣传文案、客户回复','做海报、产品图、视频','整理合同、会议记录或单据','做表格、对账、看数据','做演示、网页或业务小工具','还没用在生意上'],
+['想不到哪件事适合交给 AI','知道要什么，但说不清要求','回答很漂亮，细节却经不起核对','软件太多，选不明白','自己会一点，员工跟不上','只做得出片段，交不了成品','每次从头来，没形成固定做法'],
+['还没有','想过，没开始','试做过一部分','做完过一两件','经常有能用的成品'],
+['没有，资料靠人记','知道可以整理，还没做过','存了一些常用问法或范例','有固定的资料和操作模板','有一套持续更新、能交给同事的做法'],
+['没想过怎么再做一次','把结果收藏起来','回看当时怎么问、给了哪些资料','整理成以后能用的模板','事先就能设计步骤，换个例子也会检验'],[],
+['看懂 AI 到底能帮我做什么','解决眼前一个经营难题','现场做出一份能用的成品','学会一套能交给员工的做法','看懂投入产出，再决定要不要用','先听听其他同行怎么做'],
+['10 分钟以内','10 至 30 分钟','30 至 60 分钟','1 小时以上']];
+const industries=['餐饮住宿','商贸零售','工厂制造','农业及农产品','建筑装修','生活服务','物流运输','企业服务','其他行业'];
+const titles=['','您平时多久用一次 AI？','您常用哪些 AI 工具？','哪些工作您已经试过用 AI 做？','用 AI 做事，最让您头疼的是什么？','您用 AI 做出过能直接用的成品吗？','好用的资料和做法，您平时怎么留？','AI 这次做得不错，下次您怎么做？','哪一两件事，您最想先解决？','这次商会分享，您最想带走什么？','如果回去试一周，每天能留出多久？','这份报告怎么称呼您？'];
+const notes=['','按您本人最近的使用情况选择。','用过的都可以选，也可以选还没有用过。','可以多选，自己试过一次也算。','最多选 3 项，按真实情况填。','一张能发的海报、一份核对过的报价单、一张能用的表都算。','例如产品规格、常见问答、报价样表、员工操作步骤。','选最符合您习惯的一种。','选 1 至 2 项，先选的优先。接下来每项各问两个问题。','请选择您最希望现场解决的一件事。','只用于了解您适合的练习节奏。','用昵称或姓氏即可。无需填写手机号、公司全称、客户信息或经营数据。'];
+const stages=[
+['初步了解','先找一件风险小、做完能当场核对的事。在您熟悉的业务里，AI 有没有说错，您比谁都清楚。',0],
+['上手试用','您已经开始尝试。拿同一个问题换两组材料再做一遍，看看哪些要求必须提前交代。',0],
+['日常使用','下一步可以把您经常修改的地方写成三条标准。下次先给标准，再让 AI 动手。',1],
+['稳定应用','试着让同事用同一份模板完成一次任务。比较两份结果，找出仍然离不开您亲自解释的那一步。',2],
+['方法复用','挑一项重复业务，先记下现在的用时和返工次数。试用一周后，再决定是否值得交给更多人。',2]];
+const levels=['准备起步','初步尝试','日常在用','持续优化'];
+const nextStep=['挑一条去掉个人信息的旧记录，先手工对一遍正确结果，再用来试做。','把这次最费事的一步记下来，先做一份能反复使用的样表。','换一个同事独立做一遍，记录他还需要问您的地方。','用一周记录比较处理时间、遗漏和返工，决定哪些步骤继续保留人工核对。'];
+const courses=[['让客户看懂产品','从一张产品照和顾客的一句提问开始，做一条能说明白用途的短片或一页介绍。'],['客户问 AI，能找到您吗？','从客户的问法出发，核对企业公开资料里的服务范围、产品、联系方式，亲自验证回答。'],['从员工填表到老板看账','用一笔示例订单串起报价、交付和收款，看看员工记什么，老板查什么。']];
+const advice=['先列出昨天被问了两遍的问题。挑一件答错也能在内部改正的小事做试验。','拿一份满意的旧样本，指明哪几处要照着做，哪些数字每次都要重新确认。','把规格、价格、交期分别指回原始资料。找不到出处的内容标为待确认，禁止自动对外承诺。','用同一份脱敏材料试两款工具，比较哪一份更容易核实、需要您少改几处。','给同事一份样例、一张空表和一条验收标准。让他自己跑一遍，看卡在哪里。','先约定交付物的样子，例如一张能核对的送货单。让 AI 对着样单找出目前还缺的字段。','保留一次完整的输入、修改和确认记录，下次换一笔业务测试，别让客户信息进入公共模板。'];
+const topics=[
+['产品短视频','只有照片|零星拍过几条|能定期出片|能按客户反馈改片',[
+['不会选内容','拿一件主打产品，只回答顾客最常问的一句话。开头直接演示答案。'],
+['老板没空出镜','拍三段实物细节，让 AI 根据您口述的使用方法整理成三句旁白，核对后再配画面。'],
+['视频拍了，顾客还是看不懂','关掉声音给一位没见过产品的人看，请他说出产品解决什么麻烦。说不出的地方补一个操作镜头。'],
+['做一条太费时间','固定三个镜头，依次展示需求、操作、结果。换一款产品试拍，记录哪一步最慢。']]],
+['门店活动宣传','很少做宣传|有活动才临时做|有稳定的发布安排|会根据到店反馈调整',[
+['每次都不知道发什么','用顾客到店前最常问的一个问题作标题，配一张能回答它的实拍图。'],
+['海报信息太乱','把图缩到聊天窗口大小。先检查能否看清适合谁、什么时候来、到哪儿去。'],
+['员工发的说法不统一','把活动时间、适用商品和限制条件放进一张确认表，所有文案照表核对。'],
+['不知道宣传有没有用','每次活动只多记一项，顾客是从哪里知道的。结束后按来源核对到店数。']]],
+['本地搜索推荐','没查过|偶尔搜过自己的店|已整理对外资料|会定期换问法核对',[
+['客户问 AI，找不到我','用顾客常说的地区、需求和限制条件提问，不带店名。记录回答引用了哪些公开来源。'],
+['不同平台介绍不一致','把门店名称、地址、服务范围、联系方式逐项对齐，先更正已经过时的信息。'],
+['不清楚客户会怎样问','找三条咨询记录，删去身份信息，保留顾客自己的问法。用它们测试能否找到合适的服务。'],
+['不知道推荐能不能带来生意','接待时单独记录顾客知道您的渠道。回答中出现店名、收到咨询、实际成交分开统计。']]],
+['新客跟进','主要靠记忆|零散记在手机里|有统一跟进表|有人检查逾期和结果',[
+['咨询太多，忙时漏回','每天收工前按未回复、等客户补资料、已约下次联系三类过一遍。每条确定一个负责人。'],
+['每个人回答不一样','整理十个常见问题，把允许直接回答和必须问负责人的内容分开。'],
+['客户一问价就没下文','检查首次回复有没有说清包含什么、还缺哪项需求。选一条旧询价，试写一条只追问关键信息的回复。'],
+['不知道谁该接着跟','在跟进表加负责人、下一次联系时间和已约事项。只把超期未处理的项目放在第一屏。']]],
+['客户报价','每次重新写|会改旧报价单|有标准报价模板|能追溯每次改价与确认',[
+['需求问不全','把最近一次返工的原因变成询价必问项。缺了规格、数量或交付地时，先列出需要确认的内容。'],
+['容易漏算项目','拿一份已成交的旧单检查报价明细，逐项核对运输、安装和附加条件，金额由负责人确认。'],
+['客户只盯着总价','用一张对照表说明两种方案分别含什么、不含什么，以及适合哪种需求。'],
+['改了几版容易发错','给每版报价加日期、版本和审批人。对外发出前比对上版差异，人工确认最新版本。']]],
+['老客复购','很少回访|想起来才联系|有固定回访计划|定期核对回访和复购',[
+['不知道何时联系','按交付日和正常使用周期排出服务提醒，只保留同意接收联系的客户。'],
+['开口就像推销','从上次交付后最可能遇到的问题开始，先核实使用情况，再判断有没有后续需要。'],
+['售后意见散在聊天里','把问题按产品、批次和处理结果归类，先找出一周内重复出现的那一项。'],
+['看不出复购情况','按首次购买月份分组，核对其中有多少客户在约定周期内再次购买。']]],
+['订单分批交付','靠口头或群消息|手工登记订单|能按单查交付|异常订单有人追踪',[
+['接单以后容易漏安排','给每单一个编号，登记交付时间、负责人和下一步。每天只查到期仍未安排的单。'],
+['分批送货记不清','同一订单下每次送货单独记一行，只累计已签收的数量。用订购量减已签收量，核对还差多少。'],
+['改了需求，现场不知道','把变更时间、变更前后和确认人记在原单下，请执行人回看确认。'],
+['出了问题找不到凭证','让签收、退换和补送记录都带原订单号。抽一单，看能否沿着这个编号找到每次交付。']]],
+['采购与库存','凭经验补货|有零散进出记录|按品项记进出库|定期盘点并处理差异',[
+['有时缺货，有时积压','选一个常缺货的品项，列出到货要几天、每天用多少和实际库存，人工核对补货时间。'],
+['同一种货有好几个叫法','建立品名、规格、单位与编码对照表。先把最常出错的十个品项统一。'],
+['账面和实物对不上','只查一种货，从上次盘点数加进货、减出库，再逐条核对退货、损耗和单位换算。'],
+['供应商报价很难比','先统一规格、计量单位和含税含运条件，再比较同一采购量下的到货总成本。']]],
+['应收款与对账','靠手工翻记录|有收款流水|能按单查余额|有到期清单和复核人',[
+['不知道还有多少钱没收','用一笔模拟订单列出应收、实收、退款和调整。先人工核准计算口径，再按同一规则核对其他单。'],
+['一笔款对应几张单','单列一张分摊表，每行对应付款流水、订单号和分摊金额。分摊合计必须与到账额一致。'],
+['到期了才发现忘了跟','把约定收款日、剩余金额和负责人放到一起。每天只看即将到期和已经逾期的款项。'],
+['月底双方账目不一致','按订单号把两份脱敏明细放在一起，先找单边有记录的项目，再查双方都有但金额不同的项目。']]],
+['经营日报','主要听口头汇报|员工各交各的表|有统一经营日报|能按异常追到原始单据',[
+['员工每天重复填表','圈出几张表里重复的字段。先让同一笔业务只录一次，其他表按编号引用。'],
+['日报太长看不出重点','从老板每天要决定的三件事倒推指标，每个指标保留当前值、参照值和异常原因。'],
+['大家报的数字口径不同','拿一笔下单未收款的例子问大家算哪一天。把订单额和到账额分栏，写明统计时点。'],
+['发现异常却查不到原因','给汇总数字保留一份可回查的明细。挑昨天变化最大的数，试着追到责任人和原始记录。']]],
+['质检与巡查','主要靠人盯|群里发照片|按清单逐项登记|整改后有复查记录',[
+['照片发群里很难找','让每张照片对应日期、地点和检查项。试着按一个设备或门店找回上一次记录。'],
+['检查标准因人而异','找一张合格样例和一张问题样例，由现场负责人标出区别，做成对照清单。'],
+['问题报了没人接','每条异常都写清由谁处理、哪天完成、谁来复查。未复查的项目保留在待办里。'],
+['同一个问题总出现','把一个月的问题按地点、班次和类型归类。请现场负责人核实最常见一项的原因。']]],
+['培训与交接','口头带新人|存过零散资料|岗位有标准步骤|新人能照着做并通过检查',[
+['新员工反复问同一件事','挑新人问得最多的一件事，录一次老员工的操作说明，整理成五步以内的岗位卡。'],
+['老师傅的经验讲不清','让老师傅对照一单正常业务和一单例外情况，说明从哪一步开始做法不同。'],
+['换人后工作容易断','交接单只保留未完事项、当前进度、下一步和截止时间。请接手人按表复述。'],
+['培训完不知道会没会','准备一个脱敏练习单，先让新人独立做，再拿验收清单核对遗漏。']]]
+];
+const moduleFor=[0,0,1,1,1,1,2,2,2,2,2];
+const areas=['产品宣传','客户问答与跟进','内部经营管理'];
+const offer=(id)=>id<2?0:id<6?1:2;
+const courseStart=(o)=>offer(o.dirs[0].id);
+const classFocus=['先看一次完整示范','跟着做出一份样本','对照已有做法找出重复步骤','让同事复做并检查差异','用真实业务标准验收并决定是否推广'];
+const options=values,lessons=[['找准适用场景','从最常被问、最容易核对的一件小事开始，先学会判断哪些环节必须由人确认。'],['把经验教给 AI','给一份脱敏样例，讲清限制和成品标准，用第二个例子验证能否复用。'],['把做法交给团队','分清员工录什么、谁来复核、老板看什么。试跑一周，比较返工次数和用时。']];
+
+'use strict';
+const $=q=>document.querySelector(q),root=$('main'),box=$('dialog'),key='chamber.ai.1';
+const safe=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pad=v=>('0'+v).slice(-2),list=s=>s.split('|'),frames=['0% 0%','100% 0%','0% 100%','100% 100%'];
+const picture=(n,style='tile')=>'<div aria-hidden="true" class="picture '+style+'" style="--pos:'+frames[n]+'"></div>';
+let db={draft:null,records:[]},ok=true,current,waitId,noticeId,posterMode=0;
+try{let obj=JSON.parse(localStorage.getItem(key));if(obj&&Array.isArray(obj.records))db=obj}catch(e){ok=false}
+function save(){try{localStorage.setItem(key,JSON.stringify(db));ok=true}catch{ok=false}}
+save();
+function msg(t){clearTimeout(noticeId);$('#toast').innerText=t;$('#toast').hidden=false;noticeId=setTimeout(()=>$('#toast').hidden=true,2600)}
+function popup(title,html){box.innerHTML='<div class="row"><strong>'+title+'</strong><button class="close" aria-label="关闭" onclick="box.close()">×</button></div>'+html;if(!box.open)box.showModal();box.scrollTop=0}
+async function copy(t){try{await navigator.clipboard.writeText(t);if(box.open)box.close();msg('已复制')}catch{popup('长按复制','<textarea readonly>'+safe(t)+'</textarea>');$('dialog textarea').select()}}
+function head(history=true){return '<header><button class="brand" onclick="home()"><span class="mark"><i></i><i></i><i></i></span>商会 AI 调研</button>'+(history?'<button class="ghost" onclick="records()">我的报告'+(db.records.length?' · '+db.records.length:'')+'</button>':'<button class="ghost" onclick="home()">返回首页</button>')+'</header>'}
+function show(s){clearTimeout(waitId);root.innerHTML=s;root.focus({preventScroll:true});window.scrollTo(0,0)}
+const dust=Array.from({length:32},(_,i)=>'<i style="left:'+i*47%100+'%;top:'+i*23%100+'%;animation-delay:-'+(i%7+.3)+'s;animation-duration:'+(5+i%4)+'s"></i>').join('');
+function home(){let d=db.draft;
+show(`<section class="cover">${head()}<div class="hero">${picture(0)}<div class="glow"></div><div class="dust">${dust}</div></div>
+<div class="copy enter"><div class="eyebrow">实体经营者　 /　课前问卷</div><h1>您的生意，<br>哪一步用得上 <i>AI</i>？</h1><p>从找客户、谈订单，到管库存、对账。<br>选出最费心的一两件事，看看从哪里开始。</p>
+<div class="begin"><button class="go" id="start" onclick="begin()">${d?'继续上次的问卷':'开始填写'}<span class="duration">${d?'已答 '+count(d)+' 题':'约 3 分钟'}</span></button></div></div>
+<footer><span>${ok?'进度与报告保存在本浏览器':'当前不能自动保存，测完请下载报告'}</span><button onclick="invite()">邀请同行 <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 15V2m-5 5 5-5 5 5M5 10H3v11h18V10h-2"/></svg></button></footer></section>`)}
+function begin(fresh=false){if(fresh&&db.draft&&!confirm('放弃上次尚未完成的进度？已生成的报告会保留。'))return;if(fresh||!db.draft)db.draft={a:{},name:'',note:'',pos:0};save();ask()}
+function queue(d){return [1,2,3,4,5,6,7,8,...(d.a[8]||[]).flatMap(i=>['s'+i,'p'+i]),9,10,11]}
+function answered(d,k){return k===11?!!d.name.trim():Boolean(d.a[k]?.length)}
+function count(d){return queue(d).filter(k=>answered(d,k)).length}
+function spec(d,k){
+ if(typeof k==='string'){let n=+k.slice(1),step=k[0]==='s',t=topics[n];return {title:step?'这个方向，您现在做到哪一步了？':'您具体卡在哪些地方？',note:step?'选最接近您目前进度的一项。':'可多选，报告会逐项给出建议。',label:t[0],opts:step?list(t[1]):t[2].map(p=>p[0]),max:step?1:99}}
+ return {title:titles[k],note:notes[k],label:k<4?'使用习惯':k<8?'经营应用':k===8?'经营需求':k===11?'个人报告':'参会期待',opts:k===8?topics.map(t=>t[0]):options[k],max:({2:99,3:99,4:3,8:2})[k]||1}
+}
+function ask(){
+ let d=db.draft,q=queue(d),i=d.pos,k=q[i],s=spec(d,k),pic=(i<3?0:i<7?1:k===11?3:2);
+ let intro=`<div class="row"><button class="muted" onclick="back()">${i?'上一题':'返回首页'}</button><span class="step">${pad(i+1)} <small>/ ${q.length}</small></span></div><div class="progress">${q.map((v,j)=>'<i class="'+(j<=i?'on':'')+'"></i>').join('')}</div>`;
+ let fields=k===11?`<div class="fields"><label for="nick">称呼 · 必填</label><input id="nick" maxlength="20" autocomplete="off" placeholder="填写您的名字或昵称" value="${safe(d.name)}" oninput="updateText()"><label for="sector">您在哪个行业？ <small>选填</small></label><select id="sector" onchange="updateText()"><option value="">暂不填写</option>${industries.map((x,i)=>'<option value="'+i+'" '+(d.sector===String(i)?'selected':'')+'>'+x+'</option>').join('')}</select><label for="note">您希望现场演示哪件具体的事？ <small>选填</small></label><textarea id="note" rows="4" maxlength="500" placeholder="例如，同一笔订单分三次送货，怎么查还差多少？请勿填入真实客户或账务信息。" oninput="updateText()">${safe(d.note)}</textarea><p class="hint">答卷保存在本浏览器。生成报告后，可复制不带称呼和留言的回执，发回商会供备课。</p></div>`:
+ `<div class="choices ${[2,8].includes(k)?'columns':''}">${s.opts.map((o,j)=>`<button class="option" aria-pressed="false" onclick="choose(${j})"><em>${s.max===1?'ABCDE'[j]:'<span class="square"></span>'}</em><span>${o}</span></button>`).join('')}</div>`;
+ show(head()+`<div class="exam"><aside>${picture(pic)}<div class="shade"></div><div class="plate">实体经营者<br><b>${s.label}</b></div></aside><article class="enter">${intro}<div class="eyebrow">${s.label}</div><h2>${s.title}</h2><div class="hint">${s.note}</div>${fields}<div class="row control"><small id="saving"></small><button class="go" id="next" onclick="next()">${k===11?'查看报告':'下一题'}</button></div></article></div>`);sync()
+}
+function sync(){
+ let d=db.draft,k=queue(d)[d.pos],a=d.a[k]||[];
+ document.querySelectorAll('.option').forEach((el,j)=>{el.classList.toggle('chosen',a.includes(j));el.setAttribute('aria-pressed',a.includes(j))});
+ $('#next').disabled=!answered(d,k);$('#saving').textContent=ok?'已答 '+count(d)+' / '+queue(d).length+' 题 · 已保存':'当前无法自动保存'
+}
+function updateText(){db.draft.name=$('#nick').value;db.draft.sector=$('#sector').value;db.draft.note=$('#note').value;save();sync()}
+function choose(j){clearTimeout(waitId);let d=db.draft,k=queue(d)[d.pos],s=spec(d,k),a=d.a[k]||[];
+ if(s.max===1)a=[j];
+ else if(a.includes(j)){a=a.filter(t=>t!==j);if(k===8){delete d.a['s'+j];delete d.a['p'+j]}}
+ else if([2,3].includes(k)&&j===s.opts.length-1)a=[j];
+ else{if([2,3].includes(k))a=a.filter(t=>t!==s.opts.length-1);if(a.length>=s.max){msg('最多选 '+s.max+' 项，可点已选项取消');return}a=[...a,j]}
+ d.a[k]=a;save();sync();if(s.max===1)waitId=setTimeout(next,285)
+}
+function back(){clearTimeout(waitId);let d=db.draft;if(!d.pos)return home();d.pos--;save();ask()}
+function next(){clearTimeout(waitId);let d=db.draft;if(!d)return;let q=queue(d),k=q[d.pos];if(!answered(d,k))return;
+ if(k!==11){d.pos++;save();ask();return}
+ let miss=q.findIndex(x=>!answered(d,x));if(miss>=0){d.pos=miss;return ask()}
+ d.name=d.name.trim();d.uid=Array.from(crypto.getRandomValues(new Uint8Array(6)),b=>b.toString(16).padStart(2,'0')).join('');d.date=new Date().toLocaleDateString('zh-CN');db.records.unshift(d);db.draft=null;save();report(d)
+}
+function diagnose(d){
+ let a=d.a,score=[1,5,6,7].reduce((v,k)=>v+a[k][0],0)+[2,3].reduce((v,k)=>v+Math.min(4,a[k].filter(n=>n<options[k].length-1).length),0);
+ let rank=[5,11,17,21,24].findIndex(x=>score<=x),level=stages[rank],dirs=a[8].map(i=>{let t=topics[i],l=a['s'+i][0];return {id:i,name:t[0],stage:list(t[1])[l],l,pains:a['p'+i].map(j=>t[2][j])}});
+ return {score,rank,level,energy:Math.round(score/24*100),dirs}
+}
+const value=(d,k)=>d.a[k].map(x=>options[k][x]).join('、');
+function blocks(d){
+ let {score,energy,rank,level,dirs}=diagnose(d);
+ return [
+ ['您的 AI 使用阶段',[[level[0],level[1]],['AI 应用自评分 '+energy+' / 100','按本次自评换算，原始分 '+score+' / 24。熟悉度、工具种类、使用场景、完整作品、智库积累和复现习惯各占 4 分。'],['行业',industries[d.sector]||'未填写'],...['使用频率','常用工具','使用场景','完整作品','资料积累','遇到好结果时','核心期待','每天可投入'].map((x,i)=>[x,value(d,[1,2,3,5,6,7,9,10][i])])]],
+ ['重点经营问题',dirs.flatMap(t=>[[t.name+' · L'+(t.l+1)+' '+levels[t.l],'当前进度　'+t.stage],...t.pains,['下一步',nextStep[t.l]]])],
+ ['使用 AI 的主要障碍',d.a[4].map(n=>[options[4][n],advice[n]])],
+ ['建议现场看的案例',dirs.map(t=>[t.name,courses[offer(t.id)][1]])],
+ ['建议的学习路径',lessons.map(([title,desc],i)=>[pad(i+1)+'　'+title+(i===level[2]?'　· 建议先学':''),desc])]
+ ]
+}
+function report(d){current=d;posterMode=0;let {energy,rank,level,dirs}=diagnose(d);
+ show(head()+`<div class="report"><div class="left"><div class="piece enter">${picture([2,0,1,0,3][rank])}<div class="row"><span>经营者 AI 应用报告</span><span>阶段 L${rank+1} / 5</span></div><div><div class="serif name">${safe(d.name)} 的调研报告</div><h2>${level[0]}</h2><p class="focusline">优先事项　${dirs.map(t=>t.name).join("、")}</p><div class="meter"><i style="width:${energy}%"></i></div><div class="row"><span>自评分　${energy} / 100</span><span>${d.date}</span></div></div></div>
+ <button class="go wide" onclick="receipt()">查看并复制调研回执</button><p class="hint center spaced">粘贴到微信发给商会联系人，才算交回答卷。</p><div class="duo"><button class="ghost" onclick="exportReport()">保存报告</button><button class="ghost" onclick="poster()">分享结果卡</button></div>
+ <p class="hint center spaced">${ok?'已存入本浏览器的「我的报告」':'浏览器无法保存，请下载完整报告'} · 仅供学习参考</p></div>
+ <div class="content"><div class="eyebrow">实体经营者</div><h2>先解决「${dirs[0].name}」</h2>
+ <p>${classFocus[rank]} · ${value(d,10)} / 天</p><p class="brief">您选了「${dirs[0].pains[0][0]}」。${dirs[0].pains[0][1]}</p>
+ ${blocks(d).map(([name,parts],i)=>`<section class="section sec${i}"><div class="eyebrow">${pad(i+1)} / 05</div><h3>${name}</h3>${parts.map(([title,body],j)=>`<div class="item ${i===0&&j>1?'facts':''} ${i===4&&j===level[2]?'pick':''}"><b>${title}</b><p>${body}</p></div>`).join('')}</section>`).join('')}
+ ${d.note.trim()?'<section class="section"><h3>我想看的演示</h3><p style="white-space:pre-wrap">'+safe(d.note)+'</p></section>':''}
+ <div class="duo"><button class="ghost" onclick="invite()">邀请同行</button><button class="ghost" onclick="begin(true)">重新填写</button></div>
+ <button class="wide muted" onclick="removeOne()">移除本次记录</button></div></div>`)
+}
+function removeOne(){if(confirm('从本浏览器移除这份记录？已下载的文件不会受影响。')){db.records=db.records.filter(x=>x!==current);save();records()}}
+function records(){
+ show(head(false)+`<div class="page enter"><div class="eyebrow">实体经营者</div><h2>我的报告</h2><p class="hint">记录只在本浏览器中保留。更换设备或清理浏览数据前，请先保存报告。</p>
+ ${db.draft?'<button class="ghost wide" onclick="begin()">继续上次的问卷</button>':''}
+ ${db.records.map((d,i)=>{let {rank,level}=diagnose(d);return `<button class="log" onclick="report(db.records[${i}])">${picture([2,0,1,0,3][rank],'thumb')}<div><b>${level[0]}</b><br>${safe(d.name)}<br><small>${d.date}</small></div></button>`}).join('')||'<p class="spaced">完成调研后，您可以回到这里查看报告。</p>'}
+ <button class="go wide" onclick="begin(true)">开始新调研</button></div>`)
+}
+
+function receipt(){
+ let d=current,t=diagnose(d),payload=JSON.stringify([d.uid,d.sector||'',d.a]),data=btoa(payload);
+ let token='【商会调研】'+data+'【完】';
+ let txt='商会 AI 课前需求（不含称呼）\n行业　'+(industries[d.sector]||'未填')+'\n优先事项　'+t.dirs.map(x=>x.name).join('、')+'\n具体困难　'+t.dirs.map(x=>x.pains.map(p=>p[0]).join('、')).join(' / ')+'\n'+token;
+ popup('核对调研回执','<p>本次将复制行业和全部选择题答案，不带称呼、留言或联系方式。</p><p class="hint spaced">首选方向　'+t.dirs[0].name+'<br>使用阶段　'+t.level[0]+'</p><details class="spaced"><summary>查看全部回执内容</summary><div class="hint">'+queue(d).slice(0,-1).map(k=>{let s=spec(d,k);return '<p>'+s.title+'<br>'+d.a[k].map(i=>s.opts[i]).join('、')+'</p>'}).join('')+'</div></details><button class="go wide" id="copyReceipt">复制回执</button><p class="hint spaced">请自行粘贴发给商会联系人。末尾的统计码包含上述选项，请一并保留。微信会显示您的微信身份。</p>');$('#copyReceipt').onclick=()=>copy(txt)
+}
+
+const imageAsset=new Image();imageAsset.src="enterprise.webp";
+function qr(g,x,y,size){let [n,packed]=qrData,bits=atob(packed);g.fillStyle='#fff';g.fillRect(x,y,size*n,size*n);g.fillStyle='#0a1a19';for(let i=0;i<n*n;i++)if(bits.charCodeAt(i>>3)&(128>>(i%8)))g.fillRect(x+i%n*size,y+Math.floor(i/n)*size,size,size)}
+function printImage(link,text){return '<img alt="'+text+'" src="'+link+'"><a class="go wide" download="'+text+'.png" href="'+link+'">下载图片</a><p class="hint center spaced">手机上可长按图片保存</p>'}
+function invite(){
+ popup('邀请同行填写问卷','<p>您的生意，哪一步用得上 AI？</p><p class="hint">分享的是空白问卷，不包含您的称呼、答卷或留言。</p><canvas class="qr" width="'+qrData[0]*6+'" height="'+qrData[0]*6+'"></canvas><button class="go wide" onclick="copy(testUrl)">复制问卷链接</button><button class="ghost wide" onclick="poster(true)">保存邀请海报</button>');
+ qr($('dialog canvas').getContext('2d'),0,0,6)
+}
+function blockText(g,txt,max){
+ let line='',rows=[];for(let ch of txt){if(ch==='\n'||g.measureText(line+ch).width>max){rows.push(line);line=''}if(ch!=='\n')line+=ch}rows.push(line);return rows
+}
+async function poster(blank=false){
+ try{await imageAsset.decode()}catch{msg('封面图片加载失败，仍可复制测试链接');return}
+ let c=document.createElement('canvas');c.width=1080;c.height=1620;let g=c.getContext('2d'),o=blank?null:diagnose(current),id=blank?0:[2,0,1,0,3][o.rank];
+ g.drawImage(imageAsset,0,0,imageAsset.naturalWidth,imageAsset.naturalHeight,0,0,1080,1620);
+ let grad=g.createLinearGradient(0,0,0,1620);[[0,'#04151799'],[.2,'#09191900'],[.44,'#07191500'],[.74,'#051616ec'],[1,'#061616']].forEach(x=>grad.addColorStop(...x));g.fillStyle=grad;g.fillRect(0,0,1080,1620);
+ function line(s,y,w,style='serif',color='#fff8ed'){g.font=(style==='serif'?'600 ':'400 ')+w+'px '+(style==='serif'?'"Noto Serif SC","Songti SC",SimSun,serif':'"Microsoft YaHei",sans-serif');g.fillStyle=color;g.fillText(s,78,y,930)}
+ line('商会 · 实体经营者调研',132,42);line(blank?'经 营 者 课 前 问 卷':'我 的 AI 应 用 阶 段   /   L'+(o.rank+1),955,32,'sans','#ffcc9e');
+ line(blank?'您的生意，':o.level[0],1085,91);line(blank?'哪一步用得上 AI？':'我的下一课',1206,blank?91:54);
+ if(!blank)line('《'+lessons[o.level[2]][0]+'》',1286,49);
+ g.fillStyle='#ffedce77';g.fillRect(78,1335,925,2);line('长按识别，填写问卷',1448,44);
+ line('约 3 分钟   /   生成经营应用报告',1526,32,'sans','#dce0d8');qr(g,1010-qrData[0]*7,1350,7);
+ let link=c.toDataURL('image/png');popup(blank?'邀请海报':'个人结果卡',printImage(link,blank?'商会AI调研·邀请海报':'商会AI调研·我的阶段')+(blank?'':'<p class="hint center">只展示阶段与推荐课，已隐藏姓名、回答和留言。</p>'))
+}
+function exportReport(){
+ const d=current,w=1080,c=document.createElement('canvas'),g=c.getContext('2d');
+ const sans='"Microsoft YaHei","PingFang SC",sans-serif',song='"Noto Serif SC","Songti SC",SimSun,serif';
+ const draw=paint=>{
+ let y=100;
+ function text(t,size,color,serif=false,bold=false,extra=15){
+ g.font=(bold?'600 ':'400 ')+size+'px '+(serif?song:sans);g.fillStyle=color;
+ for(let row of blockText(g,t,915)){if(paint)g.fillText(row,80,y);y+=Math.ceil(size*1.54)}y+=extra}
+ const bron='#97481a',ink='#102e2b',gray='#3c5351';
+ text('商会 · 实体经营者调研     /     '+d.date,32,bron);y+=24;text('经营者 AI 应用报告',65,ink,true,true);text(d.name,40,gray);
+ blocks(d).forEach(([name,parts],i)=>{if(paint){g.fillStyle='#b6c2b8';g.fillRect(80,y,920,2)}y+=86;text(pad(i+1)+'   '+name,46,ink,true,true,30);
+ parts.forEach(([title,body],j)=>{if(i===0&&j>1){text(title+'　·　'+body,31,gray,false,false,13)}else{text(title,35,bron,false,true,4);text(body,32,gray,false,false,32)}});y+=20});
+ if(d.note.trim()){text('我想看的演示',40,ink,true,true);text(d.note,32,gray)}
+ text('根据本次自评生成，仅供课程学习参考。',27,gray);return Math.ceil(y+30)};
+ c.width=w;c.height=draw(false);g.fillStyle='#f7f5eb';g.fillRect(0,0,w,c.height);draw(true);
+ popup('完整报告 · 仅供本人保存',printImage(c.toDataURL('image/png'),'商会AI调研·完整报告')+'<p class="hint center">图片含称呼、学习情况和课程留言，转交前请核对。</p><button class="ghost wide" onclick="copyAnswers()">复制完整答卷（含称呼和留言）</button>')
+}
+function copyAnswers(){
+ const d=current,o=diagnose(d),t=['商会 AI 课前问卷',d.name+'　'+d.date,industries[d.sector]||'行业未填写','自测阶段 L'+(o.rank+1)+' '+o.level[0]];
+ for(let k of queue(d)){if(k===11)continue;let s=spec(d,k);t.push((typeof k==='string'?s.label+'　':'')+s.title+'\n'+d.a[k].map(i=>s.opts[i]).join('、'))}
+ if(d.note)t.push('希望现场演示\n'+d.note);copy(t.join('\n\n'))
+}
+home();
+</script></body></html>
