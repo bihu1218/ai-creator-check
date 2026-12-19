@@ -66,7 +66,27 @@ article{min-width:0}.exam h2{font-size:clamp(25px,2.42vw,34px)}.columns{grid-tem
 #ownText{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px}
 #ownText input{width:100%;min-width:0;background:#081d1d;padding:7px 9px;border:1px solid var(--line);border-radius:6px;font-size:16px}
 #ownText input::placeholder{font-size:12px}
-</style></head><body><main tabindex="-1"></main><dialog></dialog><div role="status" id="toast" hidden></div><script>
+
+dialog.shareSheet{margin:auto;position:fixed;inset:0;box-sizing:border-box;max-height:96vh;max-height:96dvh;overscroll-behavior:contain}
+.shareSheet::backdrop{background:#031112d9}
+.textSheet p[role=status]{color:#ffce96;min-height:29px;font-size:15px;margin:6px 0 10px}
+.textSheet textarea{display:block;resize:none;width:100%;font:16px/1.65 var(--simple);border:1px solid #799289;border-radius:10px;color:#fff6e5;overflow-wrap:anywhere;word-break:break-all;user-select:text;-webkit-user-select:text;-webkit-touch-callout:default;min-height:100px}
+.textSheet textarea::selection{color:#061c1d;background:#ffd6a8}
+.copyActions{display:flex;gap:10px;margin:16px 0 12px}.copyActions button{flex:1;font-size:15px;min-height:44px;padding:8px 2px}
+dialog.imageSheet[open]{display:flex;flex-direction:column;justify-content:center;width:100vw;max-width:100vw;height:100vh;height:100dvh;max-height:100vh;max-height:100dvh;padding:0;border:0;border-radius:0;background:#030b0c}
+.imageSheet .saveImageFrame{min-height:0;overflow:auto;display:flex;justify-content:center;align-items:flex-start}
+.imageSheet .saveImageFrame img{display:block;width:auto;height:auto;margin:0;max-width:100%;max-height:calc(100vh - 116px);max-height:calc(100dvh - 116px - env(safe-area-inset-bottom,0px));object-fit:contain}
+.longImage .saveImageFrame{flex:1}.longImage .saveImageFrame img{width:min(100%,700px);max-height:none}
+.imageBar{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:14px 14px calc(12px + env(safe-area-inset-bottom,0px));width:min(100%,700px);margin:0 auto;font-size:14px;line-height:1.55}
+.imageBar .hint{font-size:12px;margin-top:4px}.imageBar button{flex:none;min-height:44px;padding:8px 14px}
+dialog img{-webkit-touch-callout:default;user-select:auto;-webkit-user-select:auto}
+dialog .openLarge{display:block;margin:7px auto 0;color:var(--copper);font-size:14px;min-height:36px}
+#studio #finished .openLarge{font-size:13px;margin:0 auto}
+@media(max-height:730px){#studio #posterImage{max-height:41svh;margin:9px auto}}
+@media(max-width:355px){.imageBar{font-size:13px;padding:10px}.imageBar button{padding:6px 9px}}
+
+@media(max-width:700px){#studio #posterImage{max-height:43svh;margin:10px auto}#studio #finished .photoActions{margin:9px 0 5px}#studio #finished .wide{margin:4px 0}#studio #shareHint{font-size:13px}}
+@media(max-height:700px){#studio #posterImage{max-height:36svh}}</style></head><body><main tabindex="-1"></main><dialog></dialog><div role="status" id="toast" hidden></div><script>
 const recipient="MIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKCAYEAna1irSuZwqB2JKLq5EYaMxmfWz8918o+nChNwZQs27VWQL7QY4UIY4Qi95oUSKCNcHY8Zj4WdVwUU+jjLYLMG9AZSH85ur0FZGZn/93Liywz6LcBq/pJRDxCugKJUpKLud9JJiK99/2VN9yh0G1jTH17Yo67ODBEudeOjzZBGx/iavI/vgvOr8gOkJtHHS1cG2EfeVfOPd4ynIUd3xHG5wTml/CZl1NtywokGgdzolALh33PkQshFhX4eC5h3UQgM/1ZPiVV1lOB2OUAYf0OotvA1CeWVj0bmKRm6a/cMlC3a8W5ZBffIY5BGh2OQvZAEDVJlDpeawrgfZJLQWE3uE0SCW5ET1SDesXIEIW7mpNfVKRS3X65UG6tdRSw+X7LVt2em1r0ojJ2MWYKiuW6dJwFK29IxzgoNZWEUbOvLtNxdhUiER9tBYTgKqn5qKQAQYG2RChLL1l7VJXyEFZBqcQU/9xbSnhC4W54/0keaVaC0jQoPDeu5Mfb56algqfFAgMBAAE=",testUrl="https://bihu1218.github.io/ai-creator-check/",qrData=[37, "AAAAAAAAAAAAAAAAAAAAAAAAAP4qu/gEFS9QQC6CKroBddjV0AukT66AQW2hBAP6qq/gAA50AAD719VQAsVH1EASiWlgARoWE6AM/vTWAHyCfcQDmGczgBIWMMIAt3d0YAdKR91AJrjTaAEi1DAgD/L8+4AAcFR8A/t264AQTkMSALr/T6gF1WdjwC6hbvwBBeccoA/vxkoAAAAAAAAAAAAAAAAAAAAAAAAAAA=="];
 const values=[[],
 ['只听过，还没亲手用','偶尔问几个问题','每周用几次，处理具体工作','几乎每天都用','每天多次，已是工作习惯'],
@@ -192,7 +212,7 @@ function save(){try{localStorage.setItem(key,JSON.stringify(db));ok=true}catch{o
 save();
 function msg(t){clearTimeout(noticeId);$('#toast').innerText=t;$('#toast').hidden=false;noticeId=setTimeout(()=>$('#toast').hidden=true,2600)}
 function popup(title,html){box.innerHTML='<div class="row"><strong>'+title+'</strong><button class="close" aria-label="关闭" onclick="box.close()">×</button></div>'+html;if(!box.open)box.showModal();box.scrollTop=0}
-async function copy(t){try{await navigator.clipboard.writeText(t);if(box.open)box.close();msg('已复制')}catch{popup('长按复制','<textarea readonly>'+safe(t)+'</textarea>');$('dialog textarea').select()}}
+
 const music=new Audio();music.preload='none';music.src='banzou-full.mp3';music.loop=true;music.volume=.23;
 let intended=false,muted=false,second=false;
 try{muted=localStorage.getItem('ocean-mute')==='yes'}catch{}
@@ -2745,6 +2765,79 @@ if(incomingRef){
  document.addEventListener('visibilitychange',trackOpen);
 }
 
+// Keep the previous dialog (and its locally rendered portrait) alive.
+const inWechat=/MicroMessenger|WeChat\/|Weixin\/|wxwork/i.test(navigator.userAgent);
+function shareSheet(kind,label,markup){
+ const sheet=document.createElement('dialog');
+ sheet.className='shareSheet '+kind;
+ sheet.setAttribute('aria-label',label);
+ sheet.innerHTML=markup;
+ document.body.appendChild(sheet);
+ const parent=box.open?box:null;
+ const y=parent?.scrollTop;
+ sheet.addEventListener('close',()=>{
+  sheet.remove();
+  if(parent?.open)parent.scrollTop=y
+ },{once:true});
+ sheet.querySelector('[data-return]').onclick=()=>sheet.close();
+ sheet.showModal();
+ return sheet
+}
+function copy(value,title='复制文字'){
+ const sheet=shareSheet('textSheet',title,
+  '<div class="row"><strong>'+safe(title)+'</strong><button class="close" data-return aria-label="返回">×</button></div>'+
+  '<p role="status" aria-live="polite"></p><textarea readonly spellcheck="false" aria-label="待复制的完整文字"></textarea>'+
+  '<div class="copyActions"><button class="ghost" data-select>全选文字</button><button class="go" data-retry>再复制一次</button></div>'+
+  '<p class="hint">如果粘贴时没有内容，长按上方文字，选「全选」再点「复制」。</p>');
+ const input=sheet.querySelector('textarea'),note=sheet.querySelector('[role=status]');
+ input.value=value;
+ input.style.height=Math.min(Math.max(100,input.scrollHeight+6),Math.max(110,window.innerHeight*.4))+'px';
+ let attempt=0;
+ const manual='请长按下方文字，选择「复制」。';
+ function select(){
+  input.focus({preventScroll:true});
+  input.select();input.setSelectionRange(0,value.length);input.scrollTop=0;
+ }
+ function selectedCopy(){
+  try{select();return document.execCommand('copy')===true}catch{return false}
+ }
+ function run(){
+  const id=++attempt;
+  note.textContent='已选中全文，正在复制…';
+  select();
+  const done=ok=>{
+   if(id!==attempt||!sheet.open)return;
+   note.textContent=ok?'已复制，可以去粘贴了。':manual;
+  };
+  // Some embedded browsers only allow the selection-based command during the click.
+  if(inWechat&&selectedCopy()){done(true);return}
+  let timer;
+  const fallback=()=>{
+   clearTimeout(timer);
+   if(id===attempt&&sheet.open)done(!inWechat&&selectedCopy())
+  };
+  try{
+   if(typeof navigator.clipboard?.writeText!=='function'){fallback();return}
+   timer=setTimeout(()=>{if(id===attempt&&sheet.open){fallback();attempt++}},1100);
+   navigator.clipboard.writeText(value).then(()=>{clearTimeout(timer);done(true)},fallback);
+  }catch{fallback()}
+ }
+ sheet.querySelector('[data-select]').onclick=()=>{attempt++;select();note.textContent='已全选，请长按选中的文字复制。'};
+ sheet.querySelector('[data-retry]').onclick=run;
+ run()
+}
+function viewSaveImage(img){
+ if(!img?.getAttribute('src'))return;
+ const long=img.naturalHeight>img.naturalWidth*2;
+ const sheet=shareSheet('imageSheet'+(long?' longImage':''),'保存图片',
+  '<div class="saveImageFrame"><img alt="长按图片保存到手机"></div>'+
+  '<div class="imageBar"><div><b>长按上方图片，选择「保存图片」</b><p class="hint">'+
+  (long?'若无法保存，可用手机长截图。':'没有保存选项？可直接截屏，再裁去上下留白。')+
+  '</p></div><button class="ghost" data-return>返回</button></div>');
+ sheet.querySelector('img').src=img.src;
+ sheet.scrollTop=0
+}
+
 // Every example is fictional. Keep the order aligned with topics.
 const practice=[
  ['把产品拍明白','一款随行杯，有杯身、拆开的杯盖和刻度三个镜头。已知容量 450 毫升，杯盖可拆洗，能放进门店展示的车载杯架。','三个镜头共 15 秒。不能从照片推断保温时长，也不能承诺适配所有车型。'],
@@ -2809,13 +2902,14 @@ async function studio(){
  </section>
  <section id="finished" hidden>
  <img id="posterImage" alt="我的经营者海报，长按可保存">
- <p class="hint center">长按图片保存到相册，再发给朋友或朋友圈。</p>
- <div class="photoActions"><button class="ghost" id="revise">继续编辑</button><a id="savePoster" download="智策AI调研·经营者海报.jpg" class="go">下载海报</a></div>
+ <p class="hint center">${inWechat?'点下方「查看大图」，长按图片保存。':'可长按图片保存，或下载海报。'}</p>
+ <div class="photoActions"><button class="ghost" id="revise">继续编辑</button>${inWechat?'<button id="savePoster" class="go">查看大图保存</button>':'<a id="savePoster" download="智策AI调研·经营者海报.jpg" class="go">下载海报</a>'}</div>
+ ${inWechat?'':'<button id="openLarge" class="openLarge">没下载成功？打开大图保存</button>'}
  <button id="systemShare" hidden class="ghost wide">分享图片</button>
  <button id="copyPersonal" class="ghost wide">${invitation.personal?'复制专属邀请链接':'复制问卷链接'}</button>
  <button id="caption" class="ghost wide">复制朋友圈配文</button>
  <p class="hint center" id="shareHint" role="status">${shareNote}</p>
- <textarea id="copyFallback" hidden readonly aria-label="分享配文"></textarea>
+
  </section></div>`);
  const view=$('#studio'),canvas=$('#portrait'),g=canvas.getContext('2d',{alpha:false}),file=$('#localFile'),status=$('#photoStatus'),zoom=$('#scale'),photoTools=$('#photoTools');
  const custom=[...view.querySelectorAll('#ownText input')];
@@ -2923,7 +3017,7 @@ async function studio(){
    paint();
    const data=canvas.toDataURL('image/jpeg',.94);
    if(!data.startsWith('data:image/jpeg'))throw Error();
-   img.src=data;saveLink.href=data;
+   img.src=data;if(!inWechat)saveLink.href=data;
    compose.hidden=true;finished.hidden=false;box.scrollTop=0;
    share.hidden=true;hint.textContent=shareNote;
    if(navigator.canShare&&navigator.share&&canvas.toBlob){
@@ -2936,12 +3030,12 @@ async function studio(){
   finally{btn.disabled=false}
  };
  share.onclick=async()=>{try{await navigator.share({files:[finalFile]})}catch(e){if(e.name!=='AbortError')hint.textContent='当前环境无法直接分享，请长按保存图片。'}};
- $('#revise').onclick=()=>{finished.hidden=true;compose.hidden=false;clearImage();$('#copyFallback').hidden=true;box.scrollTop=0};
- $('#copyPersonal').onclick=()=>copy(invitation.url);
- $('#caption').onclick=async()=>{
+ $('#revise').onclick=()=>{finished.hidden=true;compose.hidden=false;clearImage();box.scrollTop=0};
+ (inWechat?saveLink:$('#openLarge')).onclick=()=>viewSaveImage(img);
+ $('#copyPersonal').onclick=()=>copy(invitation.url,invitation.personal?'专属邀请链接':'问卷链接');
+ $('#caption').onclick=()=>{
   const words=quote().join('')+'\n我刚做了一次经营者 AI 自测，拿到了一份可以当场练的样例。你最想把哪件事交给 AI 试试？\n'+invitation.url;
-  try{await navigator.clipboard.writeText(words);hint.textContent='配文已复制，发图时粘贴即可。'}
-  catch{let t=$('#copyFallback');t.hidden=false;t.value=words;t.focus();t.select();hint.textContent='请长按下方文字复制。'}
+  copy(words,'朋友圈配文')
  };
  box.addEventListener('close',()=>{
   revision++;cancelAnimationFrame(raf);photo=null;drag=null;clearImage();canvas.width=1;file.value='';view.remove()
@@ -2951,11 +3045,15 @@ async function studio(){
 
 const imageAsset=new Image();imageAsset.src="frames.webp";
 function qr(g,x,y,size,matrix=qrData){let [n,packed]=matrix,bits=atob(packed);g.fillStyle='#fff';g.fillRect(x,y,size*n,size*n);g.fillStyle='#0a1a19';for(let i=0;i<n*n;i++)if(bits.charCodeAt(i>>3)&(128>>(i%8)))g.fillRect(x+i%n*size,y+Math.floor(i/n)*size,size,size)}
-function printImage(link,text){return '<img alt="'+text+'" src="'+link+'"><a class="go wide" download="'+text+'.png" href="'+link+'">下载图片</a><p class="hint center spaced">手机上可长按图片保存</p>'}
+function printImage(link,text){
+ const large='<button class="go wide" onclick="viewSaveImage(box.querySelector(\'img\'))">查看大图保存</button>';
+ const download='<a class="go wide" download="'+text+'.png" href="'+link+'">下载图片</a><button class="openLarge" onclick="viewSaveImage(box.querySelector(\'img\'))">没下载成功？打开大图保存</button>';
+ return '<img alt="'+text+'" src="'+link+'">'+(inWechat?large:download)+'<p class="hint center spaced">手机上可长按图片保存</p>'
+}
 async function invite(){
  const share=await referralShare(db.records.find(d=>d.submitted));
  popup('邀请同行填写问卷','<p>用 AI 做生意，您能得几分？</p><p class="hint">'+(share.personal?'本次邀请关联本机最近一次已提交的报告。智策可统计您带来的打开和交卷，朋友看不到您的答卷。':'分享空白问卷。提交后可在报告里制作带个人推荐码的海报。')+'</p><canvas class="qr" width="'+qrData[0]*6+'" height="'+qrData[0]*6+'"></canvas><button class="go wide" id="copyInvite">复制邀请链接</button><button class="ghost wide" id="saveInvite">保存邀请海报</button>');
- $('#copyInvite').onclick=()=>copy(share.url);$('#saveInvite').onclick=()=>poster(true,share.matrix);
+ $('#copyInvite').onclick=()=>copy(share.url,share.personal?'专属邀请链接':'问卷链接');$('#saveInvite').onclick=()=>poster(true,share.matrix);
  qr($('dialog canvas').getContext('2d'),0,0,6,share.matrix)
 }
 function blockText(g,txt,max){
