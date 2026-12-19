@@ -150,7 +150,7 @@ const demos=[
 '把老师傅的一段操作说明整理成一张交接卡，请新人照做一遍，记录他在哪一步还需要问人。'];
 const options=values,lessons=[['找准适用场景','从最常被问、最容易核对的一件小事开始，先学会判断哪些环节必须由人确认。'],['把经验教给 AI','给一份脱敏样例，讲清限制和成品标准，用第二个例子验证能否复用。'],['把做法交给团队','分清员工录什么、谁来复核、老板看什么。试跑一周，比较返工次数和用时。']];
 
-function sendEnvelope(envelope,signal){return fetch('https://chamber-answer-box.whiteoctopus34.chatgpt.site/submit',{method:'POST',credentials:'omit',referrerPolicy:'no-referrer',body:JSON.stringify(envelope),signal})}
+function sendEnvelope(envelope,signal){return fetch('https://zhice-ai-d7g747yna4ed02eb8-1543492636.ap-shanghai.app.tcloudbase.com/zhice-in',{method:'POST',credentials:'omit',referrerPolicy:'strict-origin',body:JSON.stringify(envelope),signal})}
 'use strict';
 const $=q=>document.querySelector(q),root=$('main'),box=$('dialog'),key='chamber.ai.1';
 const safe=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
